@@ -21,7 +21,7 @@
   - [real-time stitching with OpenCV](https://pyimagesearch.com/2016/01/25/real-time-panorama-and-image-stitching-with-opencv/)
 - [ ] stitching together each stitched photo into one long image
 - [ ] saving the photo to storage or transmitting to somewhere
-- technology/tools:
+* technology/tools:
   - [OpenCV documentation](https://docs.opencv.org/4.x/index.html)
   - [Pillow (Python Imaging Library) documentation](https://pillow.readthedocs.io/en/stable/)
 
