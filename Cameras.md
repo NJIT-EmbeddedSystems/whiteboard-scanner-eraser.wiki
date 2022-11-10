@@ -1,1 +1,11 @@
 # Notes
+
+## Links
+[accessing multiple cameras with a RPi](https://pyimagesearch.com/2016/01/18/multiple-cameras-with-the-raspberry-pi-and-opencv/)
+[defisheye python module](https://pypi.org/project/defisheye)
+[defisheye module documentation and examples](http://www.fmwconcepts.com/imagemagick/defisheye/index.php)
+[correcting fisheye distortion programmatically](https://stackoverflow.com/questions/2477774/correcting-fisheye-distortion-programmatically)
+[image stitching with OpenCV](https://pyimagesearch.com/2018/12/17/image-stitching-with-opencv-and-python/)
+[real-time stitching with OpenCV](https://pyimagesearch.com/2016/01/25/real-time-panorama-and-image-stitching-with-opencv/)
+[OpenCV documentation](https://docs.opencv.org/4.x/index.html)
+[Pillow (Python Imaging Library) documentation](https://pillow.readthedocs.io/en/stable/)
