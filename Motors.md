@@ -5,3 +5,7 @@
   * Installation: https://pypi.org/project/gpiozero/
   * Github documentation: https://github.com/gpiozero/gpiozero
   * Library Usage Help: https://gpiozero.readthedocs.io/en/stable/recipes.html#
+
+* Testing using Mock Pins:
+  * Due to the unavailability of Rasberry Pi for testing, we are going to use a mock pin factory to try to simulate the functionality of the code until proper testing is possible.
+  * GPIO Zero mock pins documentation: https://gpiozero.readthedocs.io/en/stable/api_pins.html#mock-pins
