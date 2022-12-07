@@ -27,3 +27,10 @@
 
 ## GUI
 To Interface everything
+- [ ] Simple UI to control actions
+- [ ] add debug/production mode
+- [ ] have button click events
+- [ ] save file location
+- [ ] exception reporting
+- [ ] current status
+  - [ ] progress bar
