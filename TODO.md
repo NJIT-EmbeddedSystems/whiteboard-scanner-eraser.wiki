@@ -34,7 +34,7 @@ To Interface everything
 - [x] Simple UI to control actions
 - [ ] add debug/production mode
 - [ ] have button click events
-- [ ] save file location
+- [x] save file location
 - [ ] exception reporting
 - [ ] current status
   - [ ] progress bar
