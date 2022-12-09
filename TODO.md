@@ -29,7 +29,7 @@
   - [OpenCV documentation](https://docs.opencv.org/4.x/index.html)
   - [Pillow (Python Imaging Library) documentation](https://pillow.readthedocs.io/en/stable/)
 
-## GUI
+## UI
 To Interface everything
 - [x] Simple UI to control actions
 - [ ] add debug/production mode
