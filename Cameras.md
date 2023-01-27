@@ -9,3 +9,7 @@
 - [real-time stitching with OpenCV](https://pyimagesearch.com/2016/01/25/real-time-panorama-and-image-stitching-with-opencv/)
 - [OpenCV documentation](https://docs.opencv.org/4.x/index.html)
 - [Pillow (Python Imaging Library) documentation](https://pillow.readthedocs.io/en/stable/)
+
+### Algorithms
+#### Stitching
+[Seamless image stitching by minimizing false edges](https://ieeexplore.ieee.org/document/1608144)
