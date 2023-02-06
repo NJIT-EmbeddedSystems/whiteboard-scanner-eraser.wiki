@@ -6,6 +6,7 @@
 
 ### Algorithms
 #### Stitching
+- [OpenCV Documentation](https://docs.opencv.org/4.7.0/)
 - [Seamless image stitching by minimizing false edges](https://ieeexplore.ieee.org/document/1608144)
 - [image stitching with OpenCV](https://pyimagesearch.com/2018/12/17/image-stitching-with-opencv-and-python/)
 - [real-time stitching with OpenCV](https://pyimagesearch.com/2016/01/25/real-time-panorama-and-image-stitching-with-opencv/)
