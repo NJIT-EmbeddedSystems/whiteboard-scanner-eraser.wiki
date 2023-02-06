@@ -17,3 +17,5 @@
 - [defisheye python module](https://pypi.org/project/defisheye)
 - [defisheye module documentation and examples](http://www.fmwconcepts.com/imagemagick/defisheye/index.php)
 - [correcting fisheye distortion programmatically](https://stackoverflow.com/questions/2477774/correcting-fisheye-distortion-programmatically)
+##### Edge Cropping
+- [Geometric Image Transformations](https://docs.opencv.org/4.7.0/da/d54/group__imgproc__transform.html)
