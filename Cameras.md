@@ -3,6 +3,7 @@
 ## Links
 - [accessing multiple cameras with a RPi](https://pyimagesearch.com/2016/01/18/multiple-cameras-with-the-raspberry-pi-and-opencv/)
 - [Pillow (Python Imaging Library) documentation](https://pillow.readthedocs.io/en/stable/)
+- [OpenCV Image Processing Docs](https://docs.opencv.org/4.7.0/d7/dbd/group__imgproc.html)
 
 ### Algorithms
 #### Stitching
