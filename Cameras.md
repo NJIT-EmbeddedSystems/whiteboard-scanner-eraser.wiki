@@ -11,7 +11,7 @@
 - [Seamless image stitching by minimizing false edges](https://ieeexplore.ieee.org/document/1608144)
 - [image stitching with OpenCV](https://pyimagesearch.com/2018/12/17/image-stitching-with-opencv-and-python/)
 - [real-time stitching with OpenCV](https://pyimagesearch.com/2016/01/25/real-time-panorama-and-image-stitching-with-opencv/)
-- [removing seams theory (starts at 4:00)](https://www.youtube.com/watch?v=D9rAOAL12SY&list=PL2zRqk16wsdp8KbDfHKvPYNGF2L-zQASc&index=7)
+- [removing seams theory (starts at 4:00)](https://youtu.be/D9rAOAL12SY?list=PL2zRqk16wsdp8KbDfHKvPYNGF2L-zQASc&t=240)
 
 #### OCR
 ##### Distortion
