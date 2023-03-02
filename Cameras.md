@@ -15,6 +15,8 @@
 
 #### OCR
 ##### Distortion
+- [calibrate camera to remove distortion (part 1)](https://medium.com/@kennethjiang/calibrate-fisheye-lens-using-opencv-333b05afa0b0)
+- [calibrate camera to remove distortion (part 2)](https://medium.com/@kennethjiang/calibrate-fisheye-lens-using-opencv-part-2-13990f1b157f)
 - [defisheye python module](https://pypi.org/project/defisheye)
 - [defisheye module documentation and examples](http://www.fmwconcepts.com/imagemagick/defisheye/index.php)
 - [correcting fisheye distortion programmatically](https://stackoverflow.com/questions/2477774/correcting-fisheye-distortion-programmatically)
