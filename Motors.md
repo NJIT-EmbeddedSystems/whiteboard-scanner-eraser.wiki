@@ -3,9 +3,13 @@
 
 * gpiozero library: 
   * Installation: https://pypi.org/project/gpiozero/
-  * Github documentation: https://github.com/gpiozero/gpiozero
+  * GitHub documentation: https://github.com/gpiozero/gpiozero
   * Library Usage Help: https://gpiozero.readthedocs.io/en/stable/recipes.html#
 
 * Testing using Mock Pins:
-  * Due to the unavailability of a Rasberry Pi for testing, we are going to use a mock pin factory to try to simulate the functionality of the code until proper testing is possible.
+  * Due to the unavailability of a Rasberry Pi for testing, we are going to use a mock pin factory to try to simulate the functionality of the code until the proper testing is possible.
   * GPIO Zero mock pins documentation: https://gpiozero.readthedocs.io/en/stable/api_pins.html#mock-pins
+
+* The two-relay system:
+  * Arduino source code can be found here: https://robojax.com/course1/?vid=lecture52
+  * The implementation of both the basic and advanced code can be done using the OutputDevice class in GPIOzero: https://gpiozero.readthedocs.io/en/stable/api_output.html?highlight=HIGH#outputdevice
